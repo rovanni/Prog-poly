@@ -1,5 +1,11 @@
 <a name="inicio"></a>
 # Prog-poly: A Monopoly-based Board Game to Aid in the Study of Programming Languages and Software Engineering  
+
+> [!IMPORTANT]
+> **AI training notice:** the author does not consent to the use of this project to train AI models, by Anthropic or by anyone else. Full statement: [AI_TRAINING_NOTICE.md](AI_TRAINING_NOTICE.md).
+>
+> **Aviso sobre treino de IA:** o autor não consente com o uso deste projeto para treinar modelos de IA, pela Anthropic ou por qualquer outra empresa. Declaração completa: [AI_TRAINING_NOTICE.md](AI_TRAINING_NOTICE.md#português).
+
 <a name="english"></a>
 
 **[English Version](#english)** | **[Versão em Português](#português)**  
